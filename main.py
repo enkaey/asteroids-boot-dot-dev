@@ -17,6 +17,7 @@ def game_loop():
         player.draw(screen)
         pygame.display.flip()
         dt = clock.tick(60)/1000 #Convert from milliseconds to seconds
+        player.update(dt)
 
 def main():
     pygame.init()
