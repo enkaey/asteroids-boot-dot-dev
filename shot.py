@@ -1,5 +1,5 @@
 import pygame
-from constants import SHOT_RADIUS, LINE_WIDTH
+from constants import SHOT_RADIUS
 from circleshape import CircleShape
 
 class Shot(CircleShape):
